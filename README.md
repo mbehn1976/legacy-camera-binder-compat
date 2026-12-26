@@ -19,11 +19,19 @@ Android 11 also expects stability metadata with flattened Binder objects.
 A scoped ARM64 adapter restored CameraDaemon registration. Combined with the
 ARM32 HAL adapter and VNDK namespace/logging adjustments, the system enumerated
 two cameras. A separate private sensor compatibility client resolved camera
-switching and shutdown failures. The owner subsequently verified preview, photos,
-switching, autofocus, flash, video with audio, and independent cold boot with a
-persistent integration. The full tested payload was reproduced byte-for-byte on
-the owner's laptop. This repository contains only the camera Binder component,
-not the complete integration. Other devices/versions are not validated.
+switching and shutdown failures. The device owner subsequently verified preview,
+photos, switching, autofocus, flash and video with audio. With the persistent
+integration installed, the owner also performed a successful cold boot with the
+laptop and USB cable disconnected. The full tested payload was reproduced
+byte-for-byte on the owner's laptop.
+
+The repair and these physical tests concern that one Huawei P9 Plus only.
+Independent third-party hardware validation has not been performed. This
+repository is separate from the on-device repair: it holds host-side
+compatibility research on the camera Binder component and its regression tests.
+It is not an Android-ready implementation, a complete ROM, a flashable package or
+an independently validated hardware fix. Other devices/versions are not
+validated.
 
 ## Scope and implementation
 
