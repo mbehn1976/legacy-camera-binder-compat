@@ -1,0 +1,23 @@
+Legacy camera Binder compatibility for Android 11 (research prototype)
+
+Copyright 2026 Mario Behn (eligible original material, where rights are held).
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This work implements Android Open Source Project Binder interfaces and protocol
+behaviour, using platform/frameworks/native at android-8.0.0_r36 and
+android-11.0.0_r48 as references. The project's host test stand-in reproduces
+and simplifies IServiceManager declarations from the Oreo header.
+
+Original header attribution:
+Copyright (C) 2005 The Android Open Source Project
+https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-8.0.0_r36/libs/binder/include/binder/IServiceManager.h
+
+Applicable Android attribution from the upstream NOTICE:
+Android Code
+Copyright 2005-2008 The Android Open Source Project
+
+This product includes software developed as part of
+The Android Open Source Project (http://source.android.com).
+
+Developed by Mario Behn with substantial assistance from ChatGPT (OpenAI)
+and Claude Code (Anthropic). Neither attribution implies endorsement.

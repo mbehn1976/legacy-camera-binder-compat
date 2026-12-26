@@ -1,0 +1,6 @@
+/build/
+/host-model
+/host-model-ubsan
+*.o
+*.so
+*.a
